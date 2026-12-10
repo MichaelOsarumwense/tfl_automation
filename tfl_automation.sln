@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{703E0493-9523-4A01-B546-62F5BE562B50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DummyJson.Client", "src\DummyJson.Client\DummyJson.Client.csproj", "{DCA50EC1-8911-46C4-BDD9-90D725A5154F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{E576D60B-7197-4E37-95B3-DF4015B23A1A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DummyJson.ApiTests", "tests\DummyJson.ApiTests\DummyJson.ApiTests.csproj", "{333C59DE-A4B1-465D-87FC-DF896F2A4036}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCA50EC1-8911-46C4-BDD9-90D725A5154F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCA50EC1-8911-46C4-BDD9-90D725A5154F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCA50EC1-8911-46C4-BDD9-90D725A5154F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCA50EC1-8911-46C4-BDD9-90D725A5154F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{333C59DE-A4B1-465D-87FC-DF896F2A4036}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{333C59DE-A4B1-465D-87FC-DF896F2A4036}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{333C59DE-A4B1-465D-87FC-DF896F2A4036}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{333C59DE-A4B1-465D-87FC-DF896F2A4036}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DCA50EC1-8911-46C4-BDD9-90D725A5154F} = {703E0493-9523-4A01-B546-62F5BE562B50}
+		{333C59DE-A4B1-465D-87FC-DF896F2A4036} = {E576D60B-7197-4E37-95B3-DF4015B23A1A}
+	EndGlobalSection
+EndGlobal

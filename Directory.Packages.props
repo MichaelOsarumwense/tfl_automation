@@ -1,0 +1,21 @@
+<Project>
+  <!-- Central Package Management: every NuGet version is pinned in one place. -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- API client -->
+    <PackageVersion Include="RestSharp" Version="114.1.0" />
+
+    <!-- Test framework -->
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageVersion Include="NUnit" Version="4.6.1" />
+    <PackageVersion Include="NUnit3TestAdapter" Version="6.4.0" />
+    <PackageVersion Include="Reqnroll.NUnit" Version="3.3.4" />
+
+    <!-- Configuration -->
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.16" />
+  </ItemGroup>
+</Project>

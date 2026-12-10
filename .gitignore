@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# Reqnroll code-behind (regenerated from the .feature files on every build)
+*.feature.cs
+
+# Test output and reports
+TestResults/
+*.trx
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS
+.DS_Store
+
+# Challenge brief (provided by the hiring team; not part of the solution)
+*.docx

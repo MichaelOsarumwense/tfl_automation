@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schemas.reqnroll.net/reqnroll-config-latest.json",
+  "language": {
+    "feature": "en-GB"
+  },
+  "formatters": {
+    "html": {
+      "outputFilePath": "TestResults/reqnroll_report.html"
+    }
+  }
+}
